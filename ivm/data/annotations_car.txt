@@ -1,0 +1,4 @@
+truck 0
+tanker 1
+construction_vehicle 2
+trailer 3
